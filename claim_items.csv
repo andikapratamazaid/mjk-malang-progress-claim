@@ -1,0 +1,116 @@
+group,item,qty,unit,weight,progress,earned
+Pekerjaan Persiapan,Pembersihan Proyek,792.0,m2,0.0,0.0,0.0
+Pekerjaan Persiapan,Pengukuran dan bouwplank,114.0,m,0.44221514810253376,100.0,0.44221514810253376
+Pekerjaan Persiapan,Sewa Fasilitas dan perlengkapan listrik kerja,1.0,lot,0.0,0.0,0.0
+Pekerjaan Persiapan,Sewa Fasilitas dan perlengkapan air kerja,1.0,lot,0.0,0.0,0.0
+Pekerjaan Persiapan,"Mobilisasi dan demobilisasi material, alat kerja + pekerja",1.0,lot,1.357678086279709,0.0,0.0
+Pekerjaan Persiapan,Alat Bantu Pekerjaan dan Safety,1.0,lot,0.0,0.0,0.0
+Pekerjaan Struktur,Galian Tanah (Pile Cap & Tie Beam),162.042,m3,1.8857217639165997,100.0,1.8857217639165997
+Pekerjaan Struktur,Perapihan Tanah Kembali,54.014,m3,0.16761971234814219,100.0,0.16761971234814219
+Pekerjaan Struktur,Buang Tanah Bekas Galian,108.02799999999999,m3,0.33523942469628437,100.0,0.33523942469628437
+Pekerjaan Struktur,Pemadatan Tanah,792.0,m2,0.6144463110477312,100.0,0.6144463110477312
+Pekerjaan Struktur,"Pemancangan : Borepile 300x300mm, max. tertanam 6 M",44.0,ttk,4.779026863704576,100.0,4.779026863704576
+Pekerjaan Struktur,Pasir Urug t= 100 mm,3.15,m3,0.012219102776517382,100.0,0.012219102776517382
+Pekerjaan Struktur,Lantai Kerja t= 50 mm (site mix),1.575,m3,0.01832865416477607,100.0,0.01832865416477607
+Pekerjaan Struktur,Pembesian (D16-150 mm),2362.5,kg,0.5498596249432821,100.0,0.5498596249432821
+Pekerjaan Struktur,Bekisting Plywood,42.0,m2,0.32584274070713015,100.0,0.32584274070713015
+Pekerjaan Struktur,Beton Ready Mix K-300,15.75,m3,0.1832865416477607,100.0,0.1832865416477607
+Pekerjaan Struktur,Pasir Urug t= 100 mm,0.4,m3,0.0015516320986053815,100.0,0.0015516320986053815
+Pekerjaan Struktur,Lantai Kerja t= 50 mm (site mix),0.2,m3,0.0023274481479080727,100.0,0.0023274481479080727
+Pekerjaan Struktur,Pembesian (D16-150 mm),300.0,kg,0.06982344443724219,100.0,0.06982344443724219
+Pekerjaan Struktur,Bekisting Plywood,8.0,m2,0.06206528394421527,100.0,0.06206528394421527
+Pekerjaan Struktur,Beton Ready Mix K-300,2.0,m3,0.023274481479080726,100.0,0.023274481479080726
+Pekerjaan Struktur,Pasir Urug t= 100 mm,4.96875,m3,0.019274179974863727,100.0,0.019274179974863727
+Pekerjaan Struktur,Lantai Kerja t= 50 mm (site mix),2.484375,m3,0.028911269962295587,100.0,0.028911269962295587
+Pekerjaan Struktur,"Pembesian (D13,D10-150 mm)",4968.75,kg,1.1564507984918235,100.0,1.1564507984918235
+Pekerjaan Struktur,Bekisting Plywood,238.5,m2,1.8503212775869176,100.0,1.8503212775869176
+Pekerjaan Struktur,Beton Ready Mix K-300,24.84375,m3,0.2891126996229559,100.0,0.2891126996229559
+Pekerjaan Struktur,Pasir Urug t= 100 mm,0.2,m3,0.0007758160493026908,100.0,0.0007758160493026908
+Pekerjaan Struktur,Lantai Kerja t= 50 mm (site mix),0.1,m3,0.0011637240739540363,100.0,0.0011637240739540363
+Pekerjaan Struktur,"Pembesian (D13,D10-150 mm)",160.0,kg,0.03723917036652916,100.0,0.03723917036652916
+Pekerjaan Struktur,Bekisting Plywood,8.0,m2,0.06206528394421527,100.0,0.06206528394421527
+Pekerjaan Struktur,Beton Ready Mix K-300,0.8,m3,0.00930979259163229,100.0,0.00930979259163229
+Pekerjaan Struktur,Pasir Urug t= 100 mm,79.2,m3,0.3072231555238656,100.0,0.3072231555238656
+Pekerjaan Struktur,Plastik Cor,792.0,m2,0.09216694665715967,0.0,0.0
+Pekerjaan Struktur,Dowel & Shear Conector (D13 & D10),4752.0,kg,1.8433389331431935,100.0,1.8433389331431935
+Pekerjaan Struktur,"Pembesian dia. 10 mm, 2 lapis",13638.952800000001,kg,3.1743955433765625,100.0,3.1743955433765625
+Pekerjaan Struktur,Beton Ready Mix K-300,118.8,m3,1.382504199857395,100.0,1.382504199857395
+Pekerjaan Struktur,Bondek t= 0.75mm,792.0,m2,0.9216694665715968,0.0,0.0
+Pekerjaan Struktur,Shear Conector dia. 10 mm,792.0,m2,0.3072231555238656,0.0,0.0
+Pekerjaan Struktur,"Pembesian dia. 10 mm, 2 lapis",12969.088149000003,kg,3.0184880192446593,0.0,0.0
+Pekerjaan Struktur,Bekisting / Stop Cor,17.1,m2,0.13266454443076015,0.0,0.0
+Pekerjaan Struktur,Beton Ready Mix K-300,118.8,m3,1.382504199857395,0.0,0.0
+Pekerjaan Struktur,Bongkar dan pasang penyangga bondex,792.0,m2,2.150562088667059,0.0,0.0
+Pekerjaan Struktur,"Pembesian (D13,D10-150 mm)",1005.7500000000001,kg,0.23408309747585446,100.0,0.23408309747585446
+Pekerjaan Struktur,Uk. Kolom 700x400x1000mm,33.0,m2,0.256019296269888,100.0,0.256019296269888
+Pekerjaan Struktur,Uk. Kolom 300x300x500 mm,3.6,m2,0.02792937777489687,100.0,0.02792937777489687
+Pekerjaan Struktur,Uk. Kolom 700x400x1000mm,4.2,m3,0.04887641110606953,100.0,0.04887641110606953
+Pekerjaan Struktur,Uk. Kolom 300x300x500 mm,0.27,m3,0.003142054999675898,100.0,0.003142054999675898
+Pekerjaan Struktur,"Kolom K1, CROSS 600x200x11x17",6996.0,kg,3.5279459025990563,90.0,3.1751513123391506
+Pekerjaan Struktur,"Kolom K2, CROSS 500x200x10x16",11827.199999999999,kg,5.964225525903311,90.0,5.36780297331298
+Pekerjaan Struktur,"Kolom K3, WF 350x175x7x11",2465.1,kg,1.243101693038441,90.0,1.1187915237345971
+Pekerjaan Struktur,"Kolom K4, WF 250x125x6x9",1684.24,kg,0.8493292748704165,0.0,0.0
+Pekerjaan Struktur,"Kolom KA, UNP 150x75x6,5x10",222.0,kg,0.1119502559143783,0.0,0.0
+Pekerjaan Struktur,Plat sambungan,2085.84862,kg,1.0518526432777155,90.0,0.946667378949944
+Pekerjaan Struktur,"Cat zinchphosphat dan cat finish top coat , masing-masing tebal 2x30 m",2085.84862,kg,0.0,90.0,0.0
+Pekerjaan Struktur,"Balok B1, WF 150x75x5x7, talang",280.0,kg,0.14119852097308974,35.0,0.049419482340581404
+Pekerjaan Struktur,"Balok B3, WF 250x125x6x9",1953.6000000000001,kg,0.985162252046529,35.0,0.3448067882162851
+Pekerjaan Struktur,"Rafter B6, HC 450x150x6,5x9",5211.5,kg,3.03237400570573,0.0,0.0
+Pekerjaan Struktur,Plat sambungan yang terkait dengan balok,802.5,kg,0.40468504671751615,35.0,0.14163976635113065
+Pekerjaan Struktur,"Cat zinchphosphat dan cat finish top coat , masing-masing tebal 2x30 m",7454.9049,kg,0.0,35.0,0.0
+Pekerjaan Struktur,Angkur ST-41 Ø 25 mm L=600 mm + besi pengikat ankur Ø 16 mm.,60.0,Bh,0.46548962958161455,75.0,0.34911722218621094
+Pekerjaan Struktur,Dynabolt M 16 utk Kolom KA,8.0,Bh,0.031032641972107634,0.0,0.0
+Pekerjaan Struktur,HTB  Ø 16 mm,406.0,Bh,0.0,50.0,0.0
+Pekerjaan Struktur,HTB  Ø 22 mm,40.0,Bh,0.0,50.0,0.0
+Pekerjaan Struktur,"Balok B5, WF 600x200x11x17",59106.130000000005,Kg,29.80606477301132,79.0,23.546791170678944
+Pekerjaan Struktur,"Balok B4, WF 300x150x6.5x9",202.95100000000002,Kg,0.10234421796431979,0.0,0.0
+Pekerjaan Struktur,"Balok B2, WF 200x100x5.5x8",2635.875,Kg,1.3292201838212248,78.0,1.0367917433805554
+Pekerjaan Struktur,"Plat sambungan yang terkait dengan balok & kolom, tebal dan ukuran ses",4441.216,Kg,2.2396183232929348,55.00000000000001,1.2317900778111144
+Pekerjaan Struktur,"Cat zinchphosphat dan cat finish top coat , masing-masing tebal 2x30 m",66386.172,Kg,0.0,55.00000000000001,0.0
+Pekerjaan Struktur,HTB  Ø 16 mm,260.0,Bh,0.0,75.0,0.0
+Pekerjaan Struktur,HTB  Ø 25 mm,968.0,Bh,0.0,75.0,0.0
+Pekerjaan Struktur,"CNP 150 x 65 x 20 x 3,2",6404.2,Kg,3.2295127429137906,25.0,0.8073781857284477
+Pekerjaan Struktur,"Rangka lisplank, CNP 100x50x20x2,3",1428.2133333333331,Kg,0.720220036788261,0.0,0.0
+Pekerjaan Struktur,Ikatan angin  Ø 16 mm,568.8000000000001,Kg,0.2868347097481909,0.0,0.0
+Pekerjaan Struktur,Trekstang  Ø  12  mm,194.6496,Kg,0.09815798438572688,0.0,0.0
+Pekerjaan Struktur,"Plat sambungan yang terkait dengan rangka atap ,termasuk dudukan gordi",211.38480000000004,Kg,0.10659721827211567,50.0,0.053298609136057835
+Pekerjaan Struktur,"Cat zichromate dan cat finish top coat , masing-masing tebal 2x30 micr",8807.247733333334,Kg,0.0,25.0,0.0
+Pekerjaan Struktur,"Wartel mur Ø 5/8"".",40.0,Bh,0.0,0.0,0.0
+Pekerjaan Struktur,Baut HTB 12 mm,20.0,Bh,0.0,50.0,0.0
+Pekerjaan Struktur,"Baut HTB 10 mm, untuk gording",480.0,Bh,0.0,50.0,0.0
+Pekerjaan Struktur,"Atap spandek zincalume BMT = 0,40 mm , coil ex.Majadeck",923.0,M2,1.0741173202595755,0.0,0.0
+Pekerjaan Struktur,"Lisplank Colourbound BMT = 0,40 mm, ex. Majadeck.",44.55,M2,0.432032562455436,0.0,0.0
+Pekerjaan Struktur,"Nok atap zincalume BMT = 0.45 mm, coil ex Majadeck",35.5,M',0.04131220462536829,0.0,0.0
+Pekerjaan Struktur,"Flashing atap & lisplank , vertikal & horizontal zincalume BMT= 0.40 m",130.6,M',0.15198236405839716,0.0,0.0
+Pekerjaan Struktur,"CNP 150 x 65 x 20 x 3,2",1067.3666666666666,Kg,0.538252123818965,25.0,0.13456303095474126
+Pekerjaan Struktur,"Cat zichromate dan cat finish top coat , masing-masing tebal 2x30 micr",1067.3666666666666,Kg,0.0,65.0,0.0
+Pekerjaan Struktur,"Talang datar fibre t = 3 mm ex.Intec Persada, uk. 300 x 400 mm termasu",71.0,M',0.08262440925073658,0.0,0.0
+Pekerjaan Struktur,"Talang tegak pipa PVC AW Ø 4"", ex Rucika , terpasang lengkap sesuai ga",140.0,M',0.16292137035356508,0.0,0.0
+Pekerjaan Struktur,"Roof drain Ø4"",  sesuai gambar",10.0,Bh,0.03879080246513454,0.0,0.0
+Pekerjaan Struktur,"CNP 150 x 65 x 20 x 2,3",6171.0,Kg,3.1119145461604885,0.0,0.0
+Pekerjaan Struktur,Trekstang  Ø 12 mm,301.92,Kg,0.15225234804355448,0.0,0.0
+Pekerjaan Struktur,Plat sambungan yang terkait dengan rangka cladding,317.83506944444446,Kg,0.16027800613905294,0.0,0.0
+Pekerjaan Struktur,"Cat zinchphosphat dan cat finish top coat , masing-masing tebal 2x30 m",6790.755069444444,Kg,0.0,0.0,0.0
+Pekerjaan Struktur,Baut   Ø 10 mm ( untuk  gording ).,712.0,Kg,0.0,0.0,0.0
+Pekerjaan Struktur,Flashing  pojok / vertikal  t = 0.40 mm.,40.0,Bh,0.03723917036652916,0.0,0.0
+Pekerjaan Struktur,"Cladding , TCT 0,40 mm.",1110.0,M2,1.2917337220889804,0.0,0.0
+Pekerjaan Struktur,"UNP 200 x 75 x 8,5",1215.84,Kg,0.6131243204997193,0.0,0.0
+Pekerjaan Struktur,"Kolom K4, WF 250x125x6x9",710.4000000000001,Kg,0.3582408189260106,0.0,0.0
+Pekerjaan Struktur,"Balok B4, WF 300x150x6.5x9",330.3,Kg,0.16656382670504122,0.0,0.0
+Pekerjaan Struktur,"Chequre plat 0,45 mm",1283.5200000000002,Kg,0.6472540201406435,0.0,0.0
+Pekerjaan Struktur,"CNP 150 x 65 x 20 x 2,3",19.799999999999997,Kg,0.00998475255452563,0.0,0.0
+Pekerjaan Struktur,Siku 50x50x5,133.856,Kg,0.06750096151204964,0.0,0.0
+Pekerjaan Struktur,"Plat sambungan yang terkait dengan rangka cladding ,termasuk dudukan g",371.8388,Kg,0.1875110307157447,0.0,0.0
+Pekerjaan Struktur,"Cat zinchphosphat dan cat finish top coat , masing-masing tebal 2x30 m",4065.5548000000003,Kg,0.0,0.0,0.0
+Pekerjaan Struktur,Baut   Ø 16 mm,84.0,Bh,0.0,0.0,0.0
+Pekerjaan Struktur,Dynabolt M16,8.0,Bh,0.0,0.0,0.0
+Pekerjaan Struktur,Railling pipa kombinasi + finish cat,62.0,M',0.7215089258515025,0.0,0.0
+Pekerjaan Arsitektur,Finsihing Lantai : Floor Hardener Poles 5kg/m2 (El. 0.00 & El. 6.60),1584.0,m2,1.8433389331431935,50.0,0.9216694665715968
+Pekerjaan Arsitektur,Dinding Bata Ringan,114.0,m2,0.44221514810253376,65.0,0.287439846266647
+Pekerjaan Arsitektur,Plester dan Acian,228.0,m2,0.6191012073435473,45.0,0.2785955433045963
+Pekerjaan Arsitektur,Pengecatan Exterior,114.0,m2,0.22110757405126688,0.0,0.0
+Pekerjaan Arsitektur,Pengecatan Interior,114.0,m2,0.22110757405126688,0.0,0.0
+Pekerjaan Arsitektur,Pintu Besi Uk. 1200 x 2200 mm + Kusen,1.0,unit,0.1086167295137345,0.0,0.0
+Pekerjaan Arsitektur,Pintu Rolling Door Uk. 5000 x 5000 mm + Kusen,1.0,unit,0.38790802465134544,0.0,0.0
+Pekerjaan Arsitektur,Jendela Aluminium + Kaca Clear 5 mm uk. 1800 x 1800 mm + Kusen,2.0,unit,0.23274481479080728,0.0,0.0
+Pekerjaan Arsitektur,Jendela Aluminium + Kaca Clear 5 mm uk. 2700 x 1800 mm + Kusen,3.0,unit,0.5818620369770181,0.0,0.0
