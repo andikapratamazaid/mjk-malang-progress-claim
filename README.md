@@ -1,4 +1,4 @@
-# Malang Boiler Building Progress Claim Analytics — PT Modern Jaya Konstruksi
+# Malang Boiler Building Progress Claim Analytics PT Modern Jaya Konstruksi
 
 **Power BI progress claim control for a boiler building in Malang: earned weight,
 critical steel items, weight concentration, and claim readiness.**
